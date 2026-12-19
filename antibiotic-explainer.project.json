@@ -20,18 +20,23 @@
   "iterationPlan": "1) อนุมัติบท (ฟรี) 2) เลือกเสียง: พากย์หรือเพลง+ข้อความ 3) เลือกลุคจากตัวอย่าง (ฟรี) 4) ร่างแอนิเมชัน เปิดในตัวแก้ไขให้ปักหมุดแก้ (ฟรี) 5) export ไฟล์สุดท้าย",
   "script": {
     "version": 1,
-    "status": "awaiting approval",
+    "status": "approved",
     "hook": "A"
   },
   "choices": {
     "destination": "TikTok / Reels",
     "aspect": "9:16",
-    "lengthSeconds": 60
+    "lengthSeconds": 60,
+    "sound": "on-screen text only; user adds music in TikTok/CapCut",
+    "fonts": "Thai: Kanit / IBM Plex Sans Thai Looped / Prompt depending on style"
   },
   "openDecisions": [
-    "hook: A / B / C",
-    "sound: Thai voice-over vs music + on-screen text",
-    "look / style"
+    "look / style (picker open, pop-block recommended)"
   ],
-  "notes": []
+  "notes": [],
+  "styleCandidates": {
+    "pop-block": "https://gcdn.picsart.com/picsart-mcp/14014f4f-206a-4ea3-88f9-7d0e2d0a68c3.json",
+    "paper-ink": "https://gcdn.picsart.com/picsart-mcp/540dfbde-cc2b-40bb-87e7-35e582729e53.json",
+    "keynote": "https://gcdn.picsart.com/picsart-mcp/77ae5d23-eec4-41af-b1f1-6da8389d66fb.json"
+  }
 }
