@@ -1,0 +1,37 @@
+{
+  "useCase": "animated explainer (scene, motion graphics)",
+  "pace": "director",
+  "brief": {
+    "said": [
+      "แอนิเมชันให้ความรู้: ใช้ยาปฏิชีวนะผิดวิธีทำให้เกิดเชื้อดื้อยา",
+      "ลง TikTok / Reels",
+      "ยาวประมาณ 60 วินาที"
+    ],
+    "read": [
+      "ภาษาไทย (ผู้ใช้คุยภาษาไทย)",
+      "TikTok/Reels -> 1080x1920 (9:16)"
+    ],
+    "assumed": [
+      "กลุ่มเป้าหมาย: คนทั่วไป ไม่ใช่บุคลากรการแพทย์",
+      "ตัวละครเป็นการ์ตูน: เชื้อแบคทีเรีย, ไวรัส, แคปซูลยา (ไม่มีพิธีกร)",
+      "ข้อความบนจอภาษาไทยทุกฉาก เพราะคนดูมักปิดเสียง"
+    ]
+  },
+  "iterationPlan": "1) อนุมัติบท (ฟรี) 2) เลือกเสียง: พากย์หรือเพลง+ข้อความ 3) เลือกลุคจากตัวอย่าง (ฟรี) 4) ร่างแอนิเมชัน เปิดในตัวแก้ไขให้ปักหมุดแก้ (ฟรี) 5) export ไฟล์สุดท้าย",
+  "script": {
+    "version": 1,
+    "status": "awaiting approval",
+    "hook": "A"
+  },
+  "choices": {
+    "destination": "TikTok / Reels",
+    "aspect": "9:16",
+    "lengthSeconds": 60
+  },
+  "openDecisions": [
+    "hook: A / B / C",
+    "sound: Thai voice-over vs music + on-screen text",
+    "look / style"
+  ],
+  "notes": []
+}
