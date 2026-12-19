@@ -28,15 +28,17 @@
     "aspect": "9:16",
     "lengthSeconds": 60,
     "sound": "on-screen text only; user adds music in TikTok/CapCut",
-    "fonts": "Thai: Kanit / IBM Plex Sans Thai Looped / Prompt depending on style"
+    "fonts": "Thai: Kanit / IBM Plex Sans Thai Looped / Prompt depending on style",
+    "style": "pop-block (yellow #ffd23f, cream #fff6d1, ink #141414, pink #d6246e); fonts Kanit Black / Kanit SemiBold"
   },
-  "openDecisions": [
-    "look / style (picker open, pop-block recommended)"
-  ],
+  "openDecisions": [],
   "notes": [],
-  "styleCandidates": {
-    "pop-block": "https://gcdn.picsart.com/picsart-mcp/14014f4f-206a-4ea3-88f9-7d0e2d0a68c3.json",
-    "paper-ink": "https://gcdn.picsart.com/picsart-mcp/540dfbde-cc2b-40bb-87e7-35e582729e53.json",
-    "keynote": "https://gcdn.picsart.com/picsart-mcp/77ae5d23-eec4-41af-b1f1-6da8389d66fb.json"
-  }
+  "versions": [
+    {
+      "v": 1,
+      "sceneUrl": "https://gcdn.picsart.com/picsart-mcp/1c332dfb-1288-45ca-8aca-2a99e29bc03a.json",
+      "status": "in review (scene editor)",
+      "length": "60 s, 1080x1920"
+    }
+  ]
 }
